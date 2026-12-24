@@ -24,3 +24,12 @@ The generated files will be in the dist folder.
 - .openai/hosting.json — Original ChatGPT Site configuration. Remove or replace this file for a separate hosting project.
 
 The showroom includes four separately selectable car models. The viewing request uses a placeholder email address; it does not reserve real appointments. Cabin imagery is illustrative, and the interactive 3D models are not fully photorealistic. Retain the asset credits and license notices when redistributing or publishing. The archive excludes Git history, credentials, node_modules and generated build output.
+
+
+## Client website concept
+
+Automotive showroom concept with four selectable cars and interactive 360-degree views.
+
+Portfolio demonstration for prospective customers, not a commissioned or operational commercial service. Branding and integrations can be customized subject to asset licenses.
+
+[Designer portfolio](https://my-portfolio-fkmb.vercel.app/)
